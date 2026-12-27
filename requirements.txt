@@ -1,0 +1,5 @@
+# Package versions with which every reported result was produced (Python 3.13).
+# hp_check.py needs only the Python standard library.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
