@@ -42,10 +42,6 @@ python -m pip install -r requirements.txt
 No lower version limits are claimed, because older versions were not tested.
 `hp_check.py` uses only the Python standard library (plus `fdm4_ins_tip.py`).
 
-## Archive
-
-Persistent archive of this code: https://doi.org/10.5281/zenodo.XXXXXXX (DOI to be inserted).
-
 ## Reproducing the article
 
 | Output in the article | Command | Written to |
